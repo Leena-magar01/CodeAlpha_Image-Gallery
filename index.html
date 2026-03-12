@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <h1>Image Gallery</h1>
+        <p>Explore beautiful images with filtering and lightbox view</p>
+    </header>
+
+    <main>
+        <!-- Filter Buttons -->
+        <div class="filter-container">
+            <button class="filter-btn active" data-filter="all">
+                <i class="fas fa-th"></i> All
+            </button>
+            <button class="filter-btn" data-filter="nature">
+                <i class="fas fa-tree"></i> Nature
+            </button>
+            <button class="filter-btn" data-filter="architecture">
+                <i class="fas fa-building"></i> Architecture
+            </button>
+            <button class="filter-btn" data-filter="travel">
+                <i class="fas fa-plane"></i> Travel
+            </button>
+            <button class="filter-btn" data-filter="food">
+                <i class="fas fa-utensils"></i> Food
+            </button>
+        </div>
+
+        <!-- Image Gallery Grid -->
+        <div class="gallery-container">
+            <div class="gallery-grid" id="galleryGrid">
+                <!-- Images will be dynamically inserted by JavaScript -->
+            </div>
+        </div>
+    </main>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+            <button class="lightbox-close" id="lightboxClose" aria-label="Close lightbox">
+                <i class="fas fa-times"></i>
+            </button>
+        
+            <button class="lightbox-nav prev" id="prevBtn" aria-label="Previous image">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+        
+        <div class="lightbox-content">
+            <img src="" alt="" id="lightboxImage">
+            <div class="lightbox-info">
+                <h3 id="lightboxTitle"></h3>
+                <p id="lightboxCategory"></p>
+            </div>
+            <div class="lightbox-counter">
+                <span id="currentIndex">1</span> / <span id="totalImages">1</span>
+            </div>
+        </div>
+        
+        <button class="lightbox-nav next" id="nextBtn" aria-label="Next image">
+            <i class="fas fa-chevron-right"></i>
+        </button>
+    </div>
+
+    <footer>
+        <p>Created with ❤️ | Image Gallery &copy; 2024</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
